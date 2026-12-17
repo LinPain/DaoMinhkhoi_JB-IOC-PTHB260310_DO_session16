@@ -1,0 +1,4 @@
+// Add inside the existing dependencies { } block.
+dependencies {
+    implementation 'net.logstash.logback:logstash-logback-encoder:9.0'
+}
